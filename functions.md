@@ -15,7 +15,7 @@ reset.mcc
 ```bash
 #INIT
 /say this
-will be said to
+will be said too
 #MAIN
 /testfor @e[type=Sheep,r=5]
 c/gamemode 0
