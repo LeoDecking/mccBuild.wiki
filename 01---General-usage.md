@@ -26,5 +26,6 @@ ArmorStands
 ```
 
 Save it to a file with the extension `.mcc`, then you can use `mccBuild.exe YOURFILE.mcc` to create the OneCommand which is written to output\output0.txt. If it is too long - longer than 30000 characters - 3 or more files will be created.
+
 If you paste the command which  was generated in the output folder into a commandblock and activate it, the commandblocks will be placed.
 If you want to remove all commandblocks, set the commandblock, in which you pasted the command, to unconditional and activate it.
